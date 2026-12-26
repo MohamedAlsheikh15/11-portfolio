@@ -1,0 +1,330 @@
+/* =========================
+   HOME SECTION
+========================= */
+
+.home {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  padding: 5rem 0;
+  overflow: hidden;
+}
+
+.home .container {
+  display: flex;
+  align-items: center;
+}
+
+.home_content {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+/* =========================
+   HOME INFO
+========================= */
+
+.home_subtitle {
+  display: inline-block;
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.home_info h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 0.7rem;
+  color: var(--color-white);
+}
+
+.home_info h1 span {
+  color: var(--color-primary);
+}
+
+.home_info h2 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--color-light);
+  margin-bottom: 1.2rem;
+}
+
+.home_info p {
+  max-width: 550px;
+  color: var(--color-light);
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.home_buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.home_buttons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.home_buttons .btn-primary {
+  color: var(--color-bg);
+}
+
+.home_buttons .btn-outline {
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.home_buttons .btn-outline:hover {
+  background: var(--color-white);
+  color: var(--color-bg);
+  border-color: transparent;
+}
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+
+.home_social {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.home_social a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-primary-variant);
+  border-radius: 50%;
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  transition: var(--transition);
+}
+
+.home_social a:hover {
+  background: var(--color-primary);
+  color: var(--color-bg);
+  border-color: var(--color-primary);
+  transform: translateY(-5px);
+}
+
+/* =========================
+   HOME IMAGE
+========================= */
+
+.home_image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.image_shape {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1;
+  padding: 10px;
+  border: 3px solid var(--color-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 35px var(--color-primary-variant);
+  position: relative;
+}
+
+.image_placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background:linear-gradient(var(--color-primary), transparent) ;
+  color: var(--color-primary);
+  font-size: 5rem;
+  font-weight: 700;
+  overflow: hidden;
+}
+
+/* =========================
+   AVAILABILITY BADGE
+========================= */
+
+.home_badge {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid var(--color-primary-variant);
+  border-radius: 2rem;
+  background: var(--color-bg-variant);
+  color: var(--color-light);
+  font-size: 0.8rem;
+}
+
+.home_badge span {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 10px #22c55e;
+}
+/* =========================
+   HOME IMAGE BUTTONS
+========================= */
+
+.home_image_buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.home_image_buttons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.home_image_buttons .btn-primary {
+  color: var(--color-bg);
+}
+
+.home_image_buttons .btn-outline {
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.home_image_buttons .btn-outline:hover {
+  background: var(--color-white);
+  color: var(--color-bg);
+  border-color: transparent;
+}
+
+.home_social a:hover {
+  box-shadow: 0 5px 20px var(--color-primary-variant);
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+  .home {
+    padding: 4rem 0;
+  }
+
+  .home_content {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 2rem;
+  }
+
+  .home_info h1 {
+    font-size: 2.5rem;
+  }
+
+  .home_info h2 {
+    font-size: 1.3rem;
+  }
+
+  .image_shape {
+    max-width: 280px;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .home {
+    min-height: auto;
+    padding: 4rem 0;
+  }
+
+  .home_content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .home_image {
+    grid-row: 1;
+  }
+
+  .image_shape {
+    max-width: 230px;
+  }
+
+  .image_placeholder {
+    font-size: 3.5rem;
+  }
+
+  .home_info h1 {
+    font-size: 2.2rem;
+  }
+
+  .home_info h2 {
+    font-size: 1.2rem;
+  }
+
+  .home_info p {
+    margin: 0 auto;
+  }
+
+  .home_buttons,
+  .home_social {
+    justify-content: center;
+  }
+}
+@media (max-width: 600px) {
+  .home_image_buttons {
+    gap: 10px;
+  }
+
+  .home_image_buttons a {
+    padding: 0.65rem 0.9rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .home_info h1 {
+    font-size: 1.9rem;
+  }
+
+  .home_buttons {
+    gap: 0.7rem;
+  }
+
+  .home_buttons a {
+    padding: 0.65rem 0.9rem;
+    font-size: 0.8rem;
+  }
+}

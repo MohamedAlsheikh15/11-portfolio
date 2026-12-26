@@ -1,0 +1,127 @@
+.bottom_nav {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .bottom_nav {
+    position: fixed;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2000;
+
+    width: calc(100% - 24px);
+    max-width: 430px;
+    min-height: 66px;
+    padding: 8px 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2px;
+
+    background: var(--color-bg-variant);
+    border: 1px solid var(--color-primary-variant);
+    border-radius: 22px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .bottom_nav_item {
+    flex: 1;
+    min-width: 0;
+    height: 50px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    color: var(--color-light);
+    text-decoration: none;
+    border-radius: 15px;
+    transition: var(--transition);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .bottom_nav_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    transition: var(--transition);
+  }
+
+  .bottom_nav_label {
+    font-size: 0.58rem;
+    font-weight: 500;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: var(--transition);
+  }
+
+  .bottom_nav_item.active {
+    color: var(--color-primary);
+    background: var(--color-primary-variant);
+  }
+
+  .bottom_nav_item.active .bottom_nav_icon {
+    transform: translateY(-1px);
+  }
+
+  .bottom_nav_item.active .bottom_nav_label {
+    opacity: 1;
+    max-height: 14px;
+  }
+
+  .bottom_nav_item:active {
+    transform: scale(0.92);
+  }
+
+  /* Keep page content clear of the floating navigation */
+  body {
+    padding-bottom: 100px;
+  }
+
+  /* The desktop navbar is replaced by the bottom navigation */
+  .navbar {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .bottom_nav {
+    width: calc(100% - 16px);
+    bottom: calc(8px + env(safe-area-inset-bottom));
+  }
+
+  .bottom_nav_icon {
+    font-size: 1.05rem;
+  }
+
+  .bottom_nav_label {
+    font-size: 0.52rem;
+  }
+}
+
+
+
+.bottom_nav_theme {
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bottom_nav_theme .bottom_nav_icon {
+  color: var(--color-primary);
+}
+
+.bottom_nav_theme:active {
+  transform: scale(0.92);
+}
