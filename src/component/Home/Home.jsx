@@ -5,6 +5,7 @@ import { FaGithub, FaLinkedinIn, FaDownload } from "react-icons/fa";
 
 import { SiLinktree } from "react-icons/si";
 import { HiArrowRight } from "react-icons/hi";
+import TypingText from "../TypingText";
 
 function Home() {
   return (
@@ -19,7 +20,7 @@ function Home() {
               Hi, I'm <span>Mohamed Salah</span>
             </h1>
 
-            <h2>Full-Stack Developer</h2>
+            <TypingText />
 
             <p>
               I'm a passionate Web Developer focused on building modern,

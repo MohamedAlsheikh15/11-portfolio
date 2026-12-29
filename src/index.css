@@ -144,6 +144,37 @@ img {
   object-fit: cover;
 }
 
+
+/* مؤشر الكتابة */
+.typing_cursor {
+  color: var(--color-primary);
+  animation: blink 0.8s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* زرار القرآن */
+.quran_btn {
+  position: fixed;
+  right: 16px;
+  bottom: 100px;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 2rem;
+  background: var(--color-primary);
+  color: var(--color-bg);
+  font-family: inherit;
+  cursor: pointer;
+}
+
 /* ================= RESPONSIVE ================= */
 
 @media (max-width: 1024px) {
@@ -167,3 +198,5 @@ img {
     padding-bottom: 1rem;
   }
 }
+
+
