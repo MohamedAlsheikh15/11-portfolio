@@ -116,8 +116,7 @@ const projectsData = [
     technologies: ["React", "JavaScript", "CSS", "Responsive Design"],
     image: "src/images/projects/personal-project.png",
     github: `${GITHUB_URL}/project-10`,
-    live: "#",
-    comingSoon: true,
+    live: "#home",
   },
   {
     id: 10,
