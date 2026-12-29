@@ -21,8 +21,8 @@ function QuranButton() {
         onPause={() => setPlaying(false)}
       />
       <button type="button" className="quran_btn" onClick={toggle}>
+        ارح سمعك
         {playing ? <FaPause /> : <FaPlay />}
-       ارح سمعك
       </button>
     </>
   );
