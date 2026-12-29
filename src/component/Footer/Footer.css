@@ -51,6 +51,7 @@
   border-radius: 50%;
   background: linear-gradient(var(--color-primary), transparent);
   color: var(--color-primary);
+  overflow: hidden;
 }
 
 /* Brand */
