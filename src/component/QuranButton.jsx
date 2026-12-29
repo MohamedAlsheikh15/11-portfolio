@@ -22,7 +22,7 @@ function QuranButton() {
       />
       <button type="button" className="quran_btn" onClick={toggle}>
         {playing ? <FaPause /> : <FaPlay />}
-        القرآن الكريم
+       ارح سمعك
       </button>
     </>
   );
