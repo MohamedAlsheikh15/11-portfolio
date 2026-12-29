@@ -328,3 +328,20 @@
     font-size: 0.8rem;
   }
 }
+
+/* تثبيت مقاس الصورة على كل الشاشات */
+.home .image_shape {
+  max-width: clamp(230px, 28vw, 340px);
+}
+
+.home .image_placeholder {
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.home .image_placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
