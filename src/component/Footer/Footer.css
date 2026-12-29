@@ -51,9 +51,15 @@
   border-radius: 50%;
   background: linear-gradient(var(--color-primary), transparent);
   color: var(--color-primary);
-  overflow: hidden;
+  height: auto;
+  aspect-ratio: 1;
 }
-
+.footer .image_placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
 /* Brand */
 
 .footer_brand h3 {

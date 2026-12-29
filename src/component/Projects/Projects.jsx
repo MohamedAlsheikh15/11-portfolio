@@ -2,7 +2,11 @@ import { useState } from "react";
 import "./Projects.css";
 
 import { FaGithub, FaExternalLinkAlt, FaCode } from "react-icons/fa";
-
+// تحميل كل صور المشاريع
+const images = import.meta.glob("../../images/projects/*.png", {
+  eager: true,
+  import: "default",
+});
 const GITHUB_URL = "https://github.com/MohamedAlsheikh15";
 
 const projectsData = [
@@ -176,7 +180,7 @@ function Projects() {
               <div className="project_image">
                 {project.image ? (
                   <img
-                    src={project.image}
+                    src={images[`../../${project.image.replace("src/", "")}`]}
                     alt={`${project.title} project screenshot`}
                     loading="lazy"
                   />
